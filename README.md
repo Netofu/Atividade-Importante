@@ -1,4 +1,4 @@
-# Aluno: Elias Neto
+# Aluno: Elias Francisco da Silva Neto
 
 # FinControl — Controle de Despesas Pessoais
 

@@ -1,3 +1,5 @@
+# Aluno: Elias Neto
+
 # FinControl — Controle de Despesas Pessoais
 
 ## Descrição da proposta
@@ -99,9 +101,3 @@ Veja seção 3 do documento de design.
 | POST | `/api/expenses` | Criar | ✅ |
 | PUT | `/api/expenses/:id` | Atualizar | ✅ |
 | DELETE | `/api/expenses/:id` | Excluir | ✅ |
-
-## Possíveis erros e soluções
-
-- **"Network Error" no app:** a `BASE_URL` está com IP errado ou o celular não está na mesma rede do computador.
-- **"Token inválido":** o `JWT_SECRET` mudou entre execuções — faça logout e login novamente.
-- **Erro do Prisma:** rode `npx prisma migrate dev` novamente.
